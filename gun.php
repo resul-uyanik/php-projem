@@ -1,0 +1,14 @@
+<?PHP
+/*SORU: GÜN ADINA KARÞILIK GELEN SAYIYI YAZAN PROGRAMI SWITCH CASE ÝLE YAZINIZ? */ 
+$gun="salý";
+switch($gun){
+case "pazartesi"; 	echo 1;	break;
+case "salý"; 		echo 2;	break;
+case "çarþamba"; 	echo 3;	break;
+case "perþembe"; 	echo 4;	break;
+case "cuma"; 		echo 5;	break;
+case "cumartesi"; 	echo 6;	break;
+case "pazar"; 		echo 7;	break;
+default; 		echo "HATALIGÝRÝÞ";	break;
+}
+?>

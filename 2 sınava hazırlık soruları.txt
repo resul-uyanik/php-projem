@@ -1,0 +1,5 @@
+sorular
+1-)if else if   ( rastgele üretilen sayýnýn verilen aralýklara göre karþýlaþtýrýlmasý)
+2-) switch case (plaka numarasýna karþýlýk gelen il adýný ekrana yazdýrýlmasý)
+3-) FOR döngüsü (verilen aralýktaki 10 adet sayýdan en büyüðünü bulan program )
+4-) DO WHILE (rastgele üretilen belirli aralýktaki sayýlarýn toplamý istenen deðere ulaþana kadar ki sayýlarýn adeti, tek çift .......)
